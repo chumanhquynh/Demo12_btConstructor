@@ -1,0 +1,7 @@
+package Ex2;
+
+public class Student {
+    public Student() {
+        System.out.println("Student created");
+    }
+}
